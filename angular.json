@@ -39,7 +39,9 @@
                   "maximumError": "8kB"
                 }
               ],
-              "outputHashing": "all"
+              "outputHashing": "all",
+              "baseHref": "/icc-ppw-u2-02-ui-componentes/",
+              "deployUrl": "/icc-ppw-u2-02-ui-componentes/"
             },
             "development": {
               "optimization": false,
